@@ -3,16 +3,24 @@
   "WorkspaceRootPath": "C:\\Users\\lquiros\\Unity Projects\\Meiling-2\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{0D54F1EF-CA49-8CE4-31F0-C50ADF622E89}|Assembly-CSharp.csproj|c:\\users\\lquiros\\unity projects\\meiling-2\\assets\\scripts\\spellcardbullethell.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{0D54F1EF-CA49-8CE4-31F0-C50ADF622E89}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\spellcardbullethell.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{0D54F1EF-CA49-8CE4-31F0-C50ADF622E89}|Assembly-CSharp.csproj|C:\\Users\\lquiros\\Unity Projects\\Meiling-2\\assets\\scripts\\enemies\\enemy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0D54F1EF-CA49-8CE4-31F0-C50ADF622E89}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\enemies\\enemy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{0D54F1EF-CA49-8CE4-31F0-C50ADF622E89}|Assembly-CSharp.csproj|c:\\users\\lquiros\\unity projects\\meiling-2\\assets\\scripts\\spellcard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{0D54F1EF-CA49-8CE4-31F0-C50ADF622E89}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\spellcard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{0D54F1EF-CA49-8CE4-31F0-C50ADF622E89}|Assembly-CSharp.csproj|c:\\users\\lquiros\\unity projects\\meiling-2\\assets\\scripts\\entity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0D54F1EF-CA49-8CE4-31F0-C50ADF622E89}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\entity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{0D54F1EF-CA49-8CE4-31F0-C50ADF622E89}|Assembly-CSharp.csproj|C:\\Users\\lquiros\\Unity Projects\\Meiling-2\\assets\\scripts\\character.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{0D54F1EF-CA49-8CE4-31F0-C50ADF622E89}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\character.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0D54F1EF-CA49-8CE4-31F0-C50ADF622E89}|Assembly-CSharp.csproj|C:\\Users\\lquiros\\Unity Projects\\Meiling-2\\assets\\scripts\\bala.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0D54F1EF-CA49-8CE4-31F0-C50ADF622E89}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\bala.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0D54F1EF-CA49-8CE4-31F0-C50ADF622E89}|Assembly-CSharp.csproj|c:\\users\\lquiros\\unity projects\\meiling-2\\assets\\scripts\\firecontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0D54F1EF-CA49-8CE4-31F0-C50ADF622E89}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\firecontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -22,7 +30,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 1,
+          "SelectedChildIndex": 2,
           "Children": [
             {
               "$type": "Bookmark",
@@ -30,28 +38,54 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "SpellcardBulletHell.cs",
-              "DocumentMoniker": "C:\\Users\\lquiros\\Unity Projects\\Meiling-2\\Assets\\Scripts\\SpellcardBulletHell.cs",
-              "RelativeDocumentMoniker": "Assets\\Scripts\\SpellcardBulletHell.cs",
-              "ToolTip": "C:\\Users\\lquiros\\Unity Projects\\Meiling-2\\Assets\\Scripts\\SpellcardBulletHell.cs",
-              "RelativeToolTip": "Assets\\Scripts\\SpellcardBulletHell.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAGAAAAAAAAAA==",
+              "DocumentIndex": 1,
+              "Title": "Entity.cs",
+              "DocumentMoniker": "C:\\Users\\lquiros\\Unity Projects\\Meiling-2\\Assets\\Scripts\\Entity.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Entity.cs",
+              "ToolTip": "C:\\Users\\lquiros\\Unity Projects\\Meiling-2\\Assets\\Scripts\\Entity.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Entity.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAtAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-13T19:52:08.694Z",
+              "WhenOpened": "2026-12-11T17:04:56.494Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "Spellcard.cs",
-              "DocumentMoniker": "C:\\Users\\lquiros\\Unity Projects\\Meiling-2\\Assets\\Scripts\\Spellcard.cs",
-              "RelativeDocumentMoniker": "Assets\\Scripts\\Spellcard.cs",
-              "ToolTip": "C:\\Users\\lquiros\\Unity Projects\\Meiling-2\\Assets\\Scripts\\Spellcard.cs",
-              "RelativeToolTip": "Assets\\Scripts\\Spellcard.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAPAAAAAAAAAA==",
+              "DocumentIndex": 0,
+              "Title": "Enemy.cs",
+              "DocumentMoniker": "C:\\Users\\lquiros\\Unity Projects\\Meiling-2\\Assets\\Scripts\\Enemies\\Enemy.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Enemies\\Enemy.cs",
+              "ToolTip": "C:\\Users\\lquiros\\Unity Projects\\Meiling-2\\Assets\\Scripts\\Enemies\\Enemy.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Enemies\\Enemy.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAgAAAAyAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-13T19:48:01.936Z",
+              "WhenOpened": "2026-12-11T16:57:26.638Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "FireContext.cs",
+              "DocumentMoniker": "C:\\Users\\lquiros\\Unity Projects\\Meiling-2\\Assets\\Scripts\\FireContext.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\FireContext.cs",
+              "ToolTip": "C:\\Users\\lquiros\\Unity Projects\\Meiling-2\\Assets\\Scripts\\FireContext.cs",
+              "RelativeToolTip": "Assets\\Scripts\\FireContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-04T16:10:07.684Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Bala.cs",
+              "DocumentMoniker": "C:\\Users\\lquiros\\Unity Projects\\Meiling-2\\Assets\\Scripts\\Bala.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Bala.cs",
+              "ToolTip": "C:\\Users\\lquiros\\Unity Projects\\Meiling-2\\Assets\\Scripts\\Bala.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Bala.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-17T16:17:57.166Z",
               "EditorCaption": ""
             },
             {
@@ -62,9 +96,10 @@
               "RelativeDocumentMoniker": "Assets\\Scripts\\Character.cs",
               "ToolTip": "C:\\Users\\lquiros\\Unity Projects\\Meiling-2\\Assets\\Scripts\\Character.cs",
               "RelativeToolTip": "Assets\\Scripts\\Character.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAA7AAAAAAAAAA==",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAMAAAAfAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-13T18:42:11.045Z"
+              "WhenOpened": "2026-11-13T18:42:11.045Z",
+              "EditorCaption": ""
             }
           ]
         }

@@ -61,11 +61,18 @@
     <Analyzer Include="C:\Program Files\Unity\Hub\Editor\6000.3.24f1\Editor\Data\Tools\BuildPipeline\Unity.SourceGenerators\Unity.UIToolkit.SourceGenerator.dll" />
   </ItemGroup>
   <ItemGroup>
+    <Compile Include="Assets\Scripts\Enemies\SGEnemy.cs" />
+    <Compile Include="Assets\Scripts\Enemies\Kamikaze.cs" />
     <Compile Include="Assets\Scripts\Character.cs" />
-    <Compile Include="Assets\Scripts\Spellcard.cs" />
-    <Compile Include="Assets\Scripts\SpellcardBHGenerica.cs" />
-    <Compile Include="Assets\Scripts\SpellcardBulletHell.cs" />
+    <Compile Include="Assets\Scripts\Spellcards\FatherClasses\SpellcardBHGenerica.cs" />
+    <Compile Include="Assets\Scripts\Enemies\Enemy.cs" />
+    <Compile Include="Assets\Scripts\Spellcards\FatherClasses\SpellcardBulletHell.cs" />
+    <Compile Include="Assets\Scripts\Spellcards\FatherClasses\SpellcardMelee.cs" />
+    <Compile Include="Assets\Scripts\Spellcards\FatherClasses\Spellcard.cs" />
+    <Compile Include="Assets\Scripts\Entity.cs" />
+    <Compile Include="Assets\Scripts\FireContext.cs" />
     <Compile Include="Assets\Scripts\Bala.cs" />
+    <Compile Include="Assets\Scripts\Spellcards\BHCards\StandardShoot.cs" />
   </ItemGroup>
   <ItemGroup>
     <Reference Include="UnityEngine">

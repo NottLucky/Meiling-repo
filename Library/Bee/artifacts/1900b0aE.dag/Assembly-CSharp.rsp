@@ -435,9 +435,16 @@
 -analyzer:"C:/Program Files/Unity/Hub/Editor/6000.3.24f1/Editor/Data/Tools/BuildPipeline/Unity.SourceGenerators/Unity.UIToolkit.SourceGenerator.dll"
 "Assets/Scripts/Bala.cs"
 "Assets/Scripts/Character.cs"
-"Assets/Scripts/Spellcard.cs"
-"Assets/Scripts/SpellcardBHGenerica.cs"
-"Assets/Scripts/SpellcardBulletHell.cs"
+"Assets/Scripts/Enemies/Enemy.cs"
+"Assets/Scripts/Enemies/Kamikaze.cs"
+"Assets/Scripts/Enemies/SGEnemy.cs"
+"Assets/Scripts/Entity.cs"
+"Assets/Scripts/FireContext.cs"
+"Assets/Scripts/Spellcards/BHCards/StandardShoot.cs"
+"Assets/Scripts/Spellcards/FatherClasses/Spellcard.cs"
+"Assets/Scripts/Spellcards/FatherClasses/SpellcardBHGenerica.cs"
+"Assets/Scripts/Spellcards/FatherClasses/SpellcardBulletHell.cs"
+"Assets/Scripts/Spellcards/FatherClasses/SpellcardMelee.cs"
 -langversion:9.0
 /deterministic
 /optimize+
