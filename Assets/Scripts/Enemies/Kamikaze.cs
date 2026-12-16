@@ -2,22 +2,13 @@ using UnityEngine;
 
 public class Kamikaze : Enemy
 {
-    public override float health => throw new System.NotImplementedException();
-
-    public override float speed => throw new System.NotImplementedException();
-
-    public override Spellcard[] spellbook => throw new System.NotImplementedException();
-
-    public override float[] spellCooldown => throw new System.NotImplementedException();
-
-    public override int bookSize => throw new System.NotImplementedException();
-
-    public override Color color => throw new System.NotImplementedException();
-
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
-    void Start()
+    protected override void InitStats()
     {
-        
+        throw new System.NotImplementedException();
+    }
+    protected override void AddSpells()
+    {
+        throw new System.NotImplementedException();
     }
 
     // Update is called once per frame

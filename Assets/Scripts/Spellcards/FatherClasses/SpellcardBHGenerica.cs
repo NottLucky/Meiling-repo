@@ -2,7 +2,10 @@ using UnityEngine;
 
 [CreateAssetMenu(fileName = "SpellcardBHGenerica", menuName = "Scriptable Objects/SpellcardBHGenerica")]
 public abstract class SpellcardBHGenerica : SpellcardBulletHell {
-    private static Bala balaPrefab;
+    
+    public abstract float vel {  get; }
+    public abstract float dam { get; }
+    public abstract float giro { get; }
 
     protected static Bala PrefabBala
     {
@@ -28,4 +31,5 @@ public abstract class SpellcardBHGenerica : SpellcardBulletHell {
             return balaPrefab;
         }
     }
+    private static Bala balaPrefab;
 }

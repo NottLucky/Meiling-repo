@@ -4,17 +4,9 @@ using UnityEngine;
 public class Character : Entity
 {
     [Header("Movement")]
-    public float speed = 7f;
-    public float floating = 6f;
     public bool focused = false;
     public float focusSpeed = 5f;
     public float focusFloat = 3f;
-
-    [Header("Spells")]
-    public Spellcard[] spellbook;
-    public float[] spellbookcooldown;
-    public int bookSize = 4;
-    public int selectedCard = 0;
 
     [Header("Map Limits")]
     public static float limitX = 17;
@@ -22,22 +14,32 @@ public class Character : Entity
 
     [Header("Controllers")]
     public KeyCode[] spellTriggers;
-    public KeyCode focus = KeyCode.LeftShift;
-    
-    public Color color = Color.HSVToRGB(187, 100, 100); //Azul Turquesa claro (en teoría)
+    public KeyCode focus;
 
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
-    void Start()
+    private TVidas vidas;
+
+    protected override void InitStats()
     {
-        spellbook = new Spellcard[bookSize];
-        spellbookcooldown = new float[bookSize];
+        health = 10;
+        speed = 7;
+        floatSpeed = 6;
+        color = Color.HSVToRGB(187, 100, 100); //Azul Turquesa claro (en teoría)
+        bookSize = 4;
+
         spellTriggers = new KeyCode[bookSize+1];
         spellTriggers[0] = KeyCode.Mouse0;
         spellTriggers[1] = KeyCode.Alpha1;
         spellTriggers[2] = KeyCode.Alpha2;
         spellTriggers[3] = KeyCode.Alpha3;
         spellTriggers[4] = KeyCode.Alpha4;
+        focus = KeyCode.LeftShift;
 
+        if (vidas = FindFirstObjectByType<TVidas>()) {
+            vidas.refresh(health);
+        }
+    }
+    protected override void AddSpells()
+    {
         spellbook[0] = StandardShoot.CreateInstance<StandardShoot>();
     }
 
@@ -53,11 +55,11 @@ public class Character : Entity
             horizontalInput *= focusSpeed;
         } else
         {
-            verticalInput *= floating;
+            verticalInput *= floatSpeed;
             horizontalInput *= speed;
         }
         transform.Translate(Vector3.up * verticalInput * Time.deltaTime);
-        transform.Translate(Vector3.right * horizontalInput * Time.deltaTime);
+        transform.Translate(Vector3.forward * horizontalInput * Time.deltaTime);
 
         Vector3 clampedPosition = transform.position;
         clampedPosition.x = Mathf.Clamp(clampedPosition.x, -limitX, limitX);
@@ -87,16 +89,12 @@ public class Character : Entity
         }
     }
 
-    public void Shoot()
+    public override void OnReceivedShot(Bala bala)
     {
-        Spellcard spellcard = spellbook[selectedCard];
-        if (spellcard == null) {
-            Debug.Log("No tienes una carta en esa posición");
-            return;
-        }
-        if (Time.time < spellbookcooldown[selectedCard]) { return; }
-        FireContext fireContext = new FireContext(this, transform.position, transform.rotation, color);
-        spellcard.Lanzar(fireContext);
-        spellbookcooldown[selectedCard] = Time.time + spellcard.cooldown;
+        if (bala == null || bala.owner == this) { return; }
+        health -= bala.damage;
+        Destroy(bala.gameObject);
+        vidas.refresh(health);
+        if (health <= 0) Die();
     }
 }
